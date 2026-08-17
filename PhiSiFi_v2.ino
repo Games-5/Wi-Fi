@@ -157,7 +157,7 @@ void handleResult() {
       dnsServer.stop();
       WiFi.softAPdisconnect(true);
       WiFi.softAPConfig(IPAddress(192, 168, 4, 1), IPAddress(192, 168, 4, 1), IPAddress(255, 255, 255, 0));
-      WiFi.softAP("PhiSiFi_v2", "gravey4rd");
+      WiFi.softAP("Elhnafy", "01234567890");
       dnsServer.start(53, "*", IPAddress(192, 168, 4, 1));
       return;
     }
